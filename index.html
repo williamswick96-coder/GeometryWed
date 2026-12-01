@@ -1333,7 +1333,7 @@
                 .map((c) => renderIsoCube(c[0], c[1], c[2], 215, 48, size, bluePal)).join("");
 
             // Solid c (exact p. 376 shape): 3 cubes along +x (down-right) + 1 cube branching off the middle cube along +y (down-left)
-            const solidC = sortIsoCubes([[1,0,0], [0,0,0], [1,0,1], [1,1,1]])                
+            const solidC = sortIsoCubes([[0,0,0], [0,1,0], [1,0,1], [1,1,1]])                
                 .map((c) => renderIsoCube(c[0], c[1], c[2], 342, 42, size, bluePal)).join("");
 
             return `
